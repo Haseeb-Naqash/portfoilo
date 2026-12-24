@@ -7,13 +7,21 @@
   <script>
     (function () {
       var stored = localStorage.getItem('theme');
-      var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var theme = stored || 'dark';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script>
-  <title>Haseeb Naqash</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Haseeb Naqash | AI/ML Engineer &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Haseeb Naqash — AI/ML Engineer &amp; Full-Stack Developer based in Lahore, Pakistan. Specializing in Machine Learning, NLP, RAG pipelines, MERN Stack, WordPress, SEO, and Brand Identity.">
+  <meta name="keywords" content="Haseeb Naqash, AI Engineer, ML Engineer, Full-Stack Developer, MERN Stack, Python, RAG, NLP, WordPress, SEO, Lahore, Pakistan">
+  <meta name="author" content="Haseeb Naqash">
+  <meta property="og:title" content="Haseeb Naqash | AI/ML Engineer &amp; Full-Stack Developer">
+  <meta property="og:description" content="Building intelligent AI/ML systems and scalable, high-performance web applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/profile/hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haseeb Naqash | AI/ML Engineer &amp; Full-Stack Developer">
+  <meta name="twitter:description" content="Building intelligent AI/ML systems and scalable, high-performance web applications.">
 
   <!-- Favicons -->
   <link href="assets/img/logo.png" rel="icon">
@@ -65,7 +73,7 @@
         <i class="bi bi-moon-stars-fill theme-icon-dark"></i>
       </button>
 
-      <a class="btn-getstarted" href="https://wa.me/923216704217">Get Started</a>
+      <a class="btn-getstarted" href="https://wa.me/923216704217" target="_blank" rel="noopener noreferrer">Hire Me</a>
 
     </div>
   </header>
@@ -75,25 +83,35 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section">
 
-      <div class="hero-bg-animation" aria-hidden="true" data-aos="fade-in">
-        <canvas class="hero-canvas"></canvas>
+      <div class="hero-bg-animation" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
         <div class="code-grid"></div>
         <div class="hero-particles"></div>
         <div class="hero-fade-bottom"></div>
       </div>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
         <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2>Hi, I'm Haseeb Naqash</h2>
-            <p>I'm a <span class="typed"
-                data-typed-items="AI/ML Engineer, Web Developer, Data Science, Web Designer, SEO Expert, Digital Marketer"></span><span
+          <div class="col-lg-9 text-center">
+            <div class="hero-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Available for Freelance &amp; Full-Time Roles
+            </div>
+            <h1>Hi, I'm <span class="hero-name">Haseeb Naqash</span></h1>
+            <p class="hero-typed">I'm a <span class="typed"
+                data-typed-items="AI/ML Engineer, Full-Stack Developer, Data Scientist, Web Designer, SEO Specialist"></span><span
                 class="typed-cursor" aria-hidden="true"></span></p>
+            <p class="hero-summary">I build intelligent AI/ML systems, RAG pipelines, and scalable web applications that turn complex problems into clean digital products.</p>
+            <div class="hero-cta">
+              <a href="#portfolio" class="btn-hero-primary">View My Work <i class="bi bi-arrow-right"></i></a>
+              <a href="assets/img/haseeb.pdf" class="btn-hero-secondary" download="Haseeb-Naqash-CV.pdf"><i class="bi bi-download"></i> Download CV</a>
+            </div>
             <div class="social-links">
-              <a href="https://www.linkedin.com/in/haseeb-naqash/"><i class="bi bi-linkedin"></i></a>
-              <a href="https://github.com/Haseeb-Naqash"><i class="bi bi-github"></i></a>
-              <a href="https://www.instagram.com/itx_haseeb_naqash"><i class="bi bi-instagram"></i></a>
-              <a href="https://www.facebook.com/haseeb.naqash786"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.linkedin.com/in/haseeb-naqash/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="https://github.com/Haseeb-Naqash" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://www.instagram.com/itx_haseeb_naqash" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.facebook.com/haseeb.naqash786" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
             </div>
           </div>
         </div>
@@ -119,12 +137,12 @@
             <div class="profile-card">
               <div class="profile-header">
                 <div class="profile-avatar">
-                  <img src="assets/img/profile/hero.png" class="img-fluid" alt="">
-                  <div class="status-indicator"></div>
+                  <img src="assets/img/profile/hero.png" class="img-fluid" alt="Haseeb Naqash - AI/ML Engineer and Full-Stack Developer" loading="lazy" decoding="async">
+                  <div class="status-indicator" title="Open to work"></div>
                 </div>
                 <h3>Haseeb Naqash</h3>
-                <span class="role">AI/ML Engineer & Full-Stack Developer</span>
-                <div class="rating">
+                <span class="role">AI/ML Engineer &amp; Full-Stack Developer</span>
+                <div class="rating" aria-label="Rating 4.8 out of 5">
                   <i class="bi bi-star-fill"></i>
                   <i class="bi bi-star-fill"></i>
                   <i class="bi bi-star-fill"></i>
@@ -144,20 +162,20 @@
                   <p>Years</p>
                 </div>
                 <div class="stat-item">
-                  <h4>5</h4>
+                  <h4>4+</h4>
                   <p>Certifications</p>
                 </div>
               </div>
 
               <div class="profile-actions">
-                <a href="assets/img/haseeb.pdf" class="btn-primary"><i class="bi bi-download"></i> Download CV</a>
-                <a href="https://wa.me/923216704217" class="btn-secondary"><i class="bi bi-envelope"></i> Contact</a>
+                <a href="assets/img/haseeb.pdf" class="btn-primary" download="Haseeb-Naqash-CV.pdf"><i class="bi bi-download"></i> Download CV</a>
+                <a href="https://wa.me/923216704217" class="btn-secondary" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> WhatsApp</a>
               </div>
 
               <div class="social-connect">
-                <a href="https://www.linkedin.com/in/haseeb-naqash/"><i class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/Haseeb-Naqash"><i class="bi bi-github"></i></a>
-                <a href="https://www.instagram.com/itx_haseeb_naqash"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/haseeb-naqash/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/Haseeb-Naqash" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="https://www.instagram.com/itx_haseeb_naqash" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
               </div>
             </div>
           </div>
@@ -230,29 +248,18 @@
                 <div class="skills-list skills-animation">
                   <div class="skill-item">
                     <div class="skill-info">
-                      <span class="skill-name">React &amp; Next.js</span>
-                      <span class="skill-percent">95%</span>
+                      <span class="skill-name">Python, Machine Learning &amp; Data Science</span>
+                      <span class="skill-percent">92%</span>
                     </div>
                     <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
+                      <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0"
                         aria-valuemax="100"></div>
                     </div>
                   </div>
 
                   <div class="skill-item">
                     <div class="skill-info">
-                      <span class="skill-name">Node.js &amp; Express</span>
-                      <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-                        aria-valuemax="100"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <div class="skill-info">
-                      <span class="skill-name">UI/UX &amp; Figma</span>
+                      <span class="skill-name">NLP, LLMs &amp; RAG Pipelines</span>
                       <span class="skill-percent">88%</span>
                     </div>
                     <div class="progress">
@@ -263,22 +270,33 @@
 
                   <div class="skill-item">
                     <div class="skill-info">
-                      <span class="skill-name">MongoDB &amp; PostgreSQL</span>
-                      <span class="skill-percent">85%</span>
+                      <span class="skill-name">MERN Stack (React, Node.js, Express, MongoDB)</span>
+                      <span class="skill-percent">90%</span>
                     </div>
                     <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0"
+                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
                         aria-valuemax="100"></div>
                     </div>
                   </div>
 
                   <div class="skill-item">
                     <div class="skill-info">
-                      <span class="skill-name">Docker &amp; AWS</span>
-                      <span class="skill-percent">80%</span>
+                      <span class="skill-name">Django, Flask &amp; REST APIs</span>
+                      <span class="skill-percent">86%</span>
                     </div>
                     <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0"
+                      <div class="progress-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0"
+                        aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <div class="skill-item">
+                    <div class="skill-info">
+                      <span class="skill-name">WordPress, WooCommerce &amp; Technical SEO</span>
+                      <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress">
+                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
                         aria-valuemax="100"></div>
                     </div>
                   </div>
@@ -324,18 +342,16 @@
                     </div>
                   </div>
                   <div class="card-body">
-                    <h3> Associate Software Engineer</h3>
+                    <h3>Associate Software Engineer</h3>
                     <p class="company-name">Programmers Force</p>
                     <span class="duration">01 July 2026 - 03 Sep 2026</span>
-                    <p class="description">Worked on machine learning models, NLP tasks, and RAG pipelines to build
-                      intelligent, data-driven solutions.</p>
+                    <p class="description">Contributed to production AI/ML engineering workflows, optimizing NLP models and deploying scalable RAG pipelines for intelligent automation.</p>
                     <div class="skills-tags">
                       <span class="skill-tag">Python</span>
-                      <span class="skill-tag">TensorFlow</span>
-                      <span class="skill-tag">PyTorch</span>
                       <span class="skill-tag">NLP</span>
                       <span class="skill-tag">RAG</span>
-                      <span class="skill-tag">Data Analysis</span>
+                      <span class="skill-tag">PyTorch</span>
+                      <span class="skill-tag">REST APIs</span>
                     </div>
                   </div>
                 </div>
@@ -350,15 +366,13 @@
                     <h3>Software Development</h3>
                     <p class="company-name">Programmers Force / CMIT</p>
                     <span class="duration">08 Jan 2026 – 07 Jun 2026</span>
-                    <p class="description">Worked on machine learning models, NLP tasks, and RAG pipelines to build
-                      intelligent, data-driven solutions.</p>
+                    <p class="description">Built and tested machine learning prototypes, performed data preprocessing and exploratory analysis, and integrated ML models into web backends.</p>
                     <div class="skills-tags">
                       <span class="skill-tag">Python</span>
                       <span class="skill-tag">TensorFlow</span>
-                      <span class="skill-tag">PyTorch</span>
-                      <span class="skill-tag">NLP</span>
-                      <span class="skill-tag">RAG</span>
                       <span class="skill-tag">Data Analysis</span>
+                      <span class="skill-tag">Flask</span>
+                      <span class="skill-tag">SQL</span>
                     </div>
                   </div>
                 </div>
@@ -415,9 +429,9 @@
                 <div class="header-content">
                   <span class="section-badge">Education</span>
                   <h2>Academic Background</h2>
-                  <p>I am pursuing a Bachelor’s degree in Information Technology at the University of Management and
-                    Technology (UMT). My academic focus includes Artificial Intelligence, Machine Learning, and
-                    Full-Stack Web Development, where I build data-driven applications and modern web solutions.</p>
+                  <p>I hold a Bachelor’s degree in Information Technology from the University of Management and
+                    Technology (UMT). My academic focus covers Artificial Intelligence, Machine Learning, and
+                    Full-Stack Web Development, building data-driven applications and modern web solutions.</p>
                 </div>
               </div>
 
@@ -479,7 +493,7 @@
                     </div>
                     <div class="timeline-content">
                       <div class="education-meta">
-                        <span class="year-range">2016 - 2023</span>
+                        <span class="year-range">2025 - 2026</span>
                         <span class="degree-level">Certificates</span>
                       </div>
                       <h4>Professional Certifications</h4>
@@ -520,8 +534,7 @@
       <div class="container section-title" data-aos="fade-up">
         <span class="subtitle">Services</span>
         <h2>Services</h2>
-        <p>I offer a range of services to help businesses and individuals achieve their goals. My services include web
-          development, mobile app development, and digital marketing.</p>
+        <p>I offer end-to-end digital services to help businesses and individuals grow—from custom web development and AI/ML solutions to UI/UX design, branding, and SEO.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -551,7 +564,7 @@
                 <div class="icon-wrapper">
                   <i class="bi bi-robot"></i>
                 </div>
-                <h4>Al & Machine Learning</h4>
+                <h4>AI &amp; Machine Learning</h4>
                 <p>Developing smart, data-driven solutions including predictive models, Neural Networks, and RAG
                   pipelines
                   to solve complex business problems</p>
@@ -582,7 +595,7 @@
                 <div class="icon-wrapper">
                   <i class="bi bi-wordpress"></i>
                 </div>
-                <h4>Shopify & Wordpress</h4>
+                <h4>Shopify &amp; WordPress</h4>
                 <p>Expert setup and customization of high-converting Shopify stores and specialized WordPress solutions
                   for
                   businesses.</p>
@@ -630,7 +643,7 @@
                   <i class="bi bi-megaphone"></i>
                 </div>
                 <h4>Digital Marketing</h4>
-                <p>Data-driven marketing campaigns across Google, Meta and Linkedin to maximize your ROL</p>
+                <p>Data-driven marketing campaigns across Google, Meta and LinkedIn to maximize your ROI.</p>
                 <span class="read-more">
                   <span>Explore</span>
                   <i class="bi bi-arrow-right"></i>
@@ -696,7 +709,7 @@
                 <div class="icon-wrapper">
                   <i class="bi bi-robot"></i>
                 </div>
-                <h4>Al & Machine Learning</h4>
+                <h4>AI &amp; Machine Learning</h4>
                 <p>Developing smart, data-driven solutions including predictive models, Neural Networks, and RAG
                   pipelines
                   to solve complex business problems</p>
@@ -727,7 +740,7 @@
                 <div class="icon-wrapper">
                   <i class="bi bi-wordpress"></i>
                 </div>
-                <h4>Shopify & Wordpress</h4>
+                <h4>Shopify &amp; WordPress</h4>
                 <p>Expert setup and customization of high-converting Shopify stores and specialized WordPress solutions
                   for
                   businesses.</p>
@@ -773,7 +786,7 @@
                   <i class="bi bi-megaphone"></i>
                 </div>
                 <h4>Digital Marketing</h4>
-                <p>Data-driven marketing campaigns across Google, Meta and Linkedin to maximize your ROL</p>
+                <p>Data-driven marketing campaigns across Google, Meta and LinkedIn to maximize your ROI.</p>
                 <span class="read-more">
                   <span>Explore</span>
                   <i class="bi bi-arrow-right"></i>
@@ -805,11 +818,11 @@
               <div class="row align-items-center">
                 <div class="col-lg-8">
                   <h3>Ready to Scale Your Business?</h3>
-                  <p>Let’s discuss how our development, AI, and digital marketing services can help you achieve your
-                    business goals</p>
+                  <p>Let’s discuss how my development, AI, and digital marketing services can help you achieve your
+                    business goals.</p>
                 </div>
                 <div class="col-lg-4 text-lg-end text-center">
-                  <a href="https://wa.me/923216704217" class="cta-btn">Start Your Project</a>
+                  <a href="https://wa.me/923216704217" class="cta-btn" target="_blank" rel="noopener noreferrer">Start Your Project</a>
                 </div>
               </div>
             </div>
@@ -827,7 +840,7 @@
       <div class="container section-title" data-aos="fade-up">
         <span class="subtitle">Portfolio</span>
         <h2>Portfolio</h2>
-        <p>Showcase of our best work across web development, AI, and digital marketing</p>
+        <p>A showcase of my selected work across web development, AI/ML, branding, and digital marketing.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -848,7 +861,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-development">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/GameAcoount.png" alt="AI Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/GameAcoount.png" alt="Gaming Account Sales and Purchase Platform" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">Final Year Project</span>
@@ -878,7 +891,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/AI Interview Agent.webp" alt="AI Project" class="img-fluid"
+                  <img src="assets/img/portfolio/AI Interview Agent.webp" alt="AI Interview Agent using Python, OpenCV, and Flask" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -889,7 +902,7 @@
                       <a href="assets/img/portfolio/AI Interview Agent.webp" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -910,7 +923,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Perfect Touch.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/Perfect Touch.webp" alt="Perfect Touch House Cleaning Services USA website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -929,7 +942,7 @@
                 </div>
                 <div class="portfolio-meta">
                   <div class="project-tags">
-                    <span class="tag">web</span>
+                    <span class="tag">Web</span>
                     <span class="tag">WordPress</span>
                     <span class="tag">PHP</span>
                     <span class="tag">Marketing</span>
@@ -942,7 +955,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/AI-Note-Taker.jpg" alt="AI Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/AI-Note-Taker.jpg" alt="AI Meeting Note Taker using Python, OpenAI, and Flask" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">AI Project</span>
@@ -952,7 +965,7 @@
                       <a href="assets/img/portfolio/AI-Note-Taker.jpg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -973,7 +986,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/uni project.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/uni project.webp" alt="Buy and Sale Products PHP MySQL website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1003,7 +1016,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development filter-seo">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Meezab.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/Meezab.webp" alt="Meezab Air Travel and Tours WordPress website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1031,10 +1044,10 @@
               </div>
             </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-creative">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Car Showroom Management System.png" alt="Development Project"
+                  <img src="assets/img/portfolio/Car Showroom Management System.png" alt="Car Showroom Management System built with Python Django"
                     class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1066,7 +1079,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-development filter-digital filter-seo">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/lorena.png" alt="Digital Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/lorena.png" alt="Lorena Organics cosmetics e-commerce website" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">Cosmetics Website & Digital Marketing</span>
@@ -1097,7 +1110,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graphic filter-digital">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/lorena-branding.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/lorena-branding.svg" alt="Lorena Organics brand identity and packaging design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1128,7 +1141,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graphic">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/arvion-parfum.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/arvion-parfum.svg" alt="Arvion Parfum packaging and label design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1139,7 +1152,7 @@
                       <a href="assets/img/portfolio/arvion-parfum.svg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1159,7 +1172,7 @@
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graphic filter-digital">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/meezab-education.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/meezab-education.svg" alt="Meezab Education brand identity and social media design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1170,7 +1183,7 @@
                       <a href="assets/img/portfolio/meezab-education.svg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1212,17 +1225,17 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/portfolio-1.webp" alt="AI Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/GameAcoount.png" alt="Gaming Account Sales and Purchase Platform" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">Final Year Project</span>
                       <h4>Gaming Account Sales & Purchase Platform</h4>
                     </div>
                     <div class="portfolio-actions">
-                      <a href="assets/img/portfolio/portfolio-1.webp" class="glightbox portfolio-link">
+                      <a href="assets/img/portfolio/GameAcoount.png" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1242,7 +1255,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/AI Interview Agent.webp" alt="AI Project" class="img-fluid"
+                  <img src="assets/img/portfolio/AI Interview Agent.webp" alt="AI Interview Agent using Python, OpenCV, and Flask" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1253,7 +1266,7 @@
                       <a href="assets/img/portfolio/AI Interview Agent.webp" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1275,7 +1288,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Perfect Touch.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/Perfect Touch.webp" alt="Perfect Touch House Cleaning Services USA website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1294,7 +1307,7 @@
                 </div>
                 <div class="portfolio-meta">
                   <div class="project-tags">
-                    <span class="tag">web</span>
+                    <span class="tag">Web</span>
                     <span class="tag">WordPress</span>
                     <span class="tag">PHP</span>
                     <span class="tag">Marketing</span>
@@ -1307,7 +1320,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/AI-Note-Taker.jpg" alt="AI Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/AI-Note-Taker.jpg" alt="AI Meeting Note Taker using Python, OpenAI, and Flask" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">AI Project</span>
@@ -1317,7 +1330,7 @@
                       <a href="assets/img/portfolio/AI-Note-Taker.jpg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1338,7 +1351,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/uni project.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/uni project.webp" alt="Buy and Sale Products PHP MySQL website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1368,7 +1381,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Meezab.webp" alt="Development Project" class="img-fluid"
+                  <img src="assets/img/portfolio/Meezab.webp" alt="Meezab Air Travel and Tours WordPress website" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1399,8 +1412,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/Car Showroom Management System.png" alt="Development Project"
-                    class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/Car Showroom Management System.png" alt="Car Showroom Management System built with Python Django" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">Python Django Website</span>
@@ -1431,7 +1443,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/lorena.png" alt="Digital Project" class="img-fluid" loading="lazy">
+                  <img src="assets/img/portfolio/lorena.png" alt="Lorena Organics cosmetics e-commerce website" class="img-fluid" loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
                       <span class="project-category">Cosmetics Website & Digital Marketing</span>
@@ -1462,7 +1474,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/lorena-branding.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/lorena-branding.svg" alt="Lorena Organics brand identity and packaging design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1493,7 +1505,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/arvion-parfum.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/arvion-parfum.svg" alt="Arvion Parfum packaging and label design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1504,7 +1516,7 @@
                       <a href="assets/img/portfolio/arvion-parfum.svg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1524,7 +1536,7 @@
             <div class="swiper-slide portfolio-item">
               <div class="portfolio-card">
                 <div class="portfolio-image-container">
-                  <img src="assets/img/portfolio/meezab-education.svg" alt="Graphic Design Project" class="img-fluid"
+                  <img src="assets/img/portfolio/meezab-education.svg" alt="Meezab Education brand identity and social media design" class="img-fluid"
                     loading="lazy">
                   <div class="portfolio-overlay">
                     <div class="portfolio-info">
@@ -1535,7 +1547,7 @@
                       <a href="assets/img/portfolio/meezab-education.svg" class="glightbox portfolio-link">
                         <i class="bi bi-plus-lg"></i>
                       </a>
-                      <a href="#" class="portfolio-details">
+                      <a href="https://www.linkedin.com/in/haseeb-naqash/details/projects/" class="portfolio-details" target="_blank" rel="noopener noreferrer" aria-label="View project details on LinkedIn">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -1560,9 +1572,7 @@
           <div class="row align-items-center">
             <div class="col-lg-8">
               <h3>Like what you see?</h3>
-              <p>Ready to scale your business? Let’s discuss how our development, AI, and digital marketing services can
-                help
-                you achieve your business goals</p>
+              <p>Ready to build something impactful? Let’s discuss how my development, AI, and digital marketing expertise can help you achieve your goals.</p>
             </div>
             <div class="col-lg-4 text-lg-end">
               <a href="#contact" class="btn btn-accent">Let's Work Together</a>
@@ -1581,8 +1591,7 @@
       <div class="container section-title" data-aos="fade-up">
         <span class="subtitle">Contact</span>
         <h2>Contact</h2>
-        <p>Ready to scale your business? Let’s discuss how our development, AI, and digital marketing services can help
-          you achieve your business goals</p>
+        <p>Have a project in mind or want to collaborate? Reach out and I’ll get back to you within 24 hours.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -1626,28 +1635,39 @@
             <form action="https://api.web3forms.com/submit" method="POST" class="custom-contact-form" id="contactForm">
               <!-- Replace with your Access Key from web3forms.com -->
               <input type="hidden" name="access_key" value="88aa15b6-b946-4a1b-9bbf-bdb7daa94442">
+              <input type="hidden" name="from_name" value="Haseeb Naqash Portfolio">
 
               <div class="row gy-4">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <label for="contact-name" class="visually-hidden">Your Name</label>
+                  <input type="text" id="contact-name" name="name" class="form-control" placeholder="Your Name" autocomplete="name" required>
                 </div>
 
                 <div class="col-md-6">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  <label for="contact-email" class="visually-hidden">Your Email</label>
+                  <input type="email" id="contact-email" class="form-control" name="email" placeholder="Your Email" autocomplete="email" required>
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <label for="contact-subject" class="visually-hidden">Subject</label>
+                  <input type="text" id="contact-subject" class="form-control" name="subject" placeholder="Subject" required>
                 </div>
 
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  <label for="contact-message" class="visually-hidden">Message</label>
+                  <textarea id="contact-message" class="form-control" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
                 </div>
 
-                <div class="col-md-12 text-center mt-4">
-                  <button type="submit" class="cta-btn border-0 py-2 px-4 rounded-pill text-white"
-                    style="background-color: var(--accent-color);">Send Message</button>
+                <div class="col-md-12">
+                  <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <button type="submit" class="btn-submit">
+                    <span class="btn-label">Send Message</span>
+                    <i class="bi bi-send ms-2"></i>
+                  </button>
                 </div>
 
               </div>
@@ -1670,13 +1690,12 @@
           <a href="index.html" class="logo d-flex align-items-center">
             <img src="assets/img/logo.png" alt="Haseeb Naqash">
           </a>
-          <p>We are a team of passionate developers and designers who love to create beautiful and functional websites.
-            We specialize in web development, AI, and digital marketing services.</p>
+          <p>AI/ML Engineer and Full-Stack Developer based in Lahore, Pakistan. I build intelligent systems, scalable web applications, and results-driven digital brands.</p>
           <div class="social-links d-flex mt-4">
-            <a href="https://github.com/Haseeb-Naqash"><i class="bi bi-github"></i></a>
-            <a href="https://www.facebook.com/haseeb.naqash786"><i class="bi bi-facebook"></i></a>
-            <a href="https://www.instagram.com/itx_haseeb_naqash"><i class="bi bi-instagram"></i></a>
-            <a href="https://www.linkedin.com/in/haseeb-naqash/"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/Haseeb-Naqash" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.facebook.com/haseeb.naqash786" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/itx_haseeb_naqash" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/haseeb-naqash/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
           </div>
         </div>
 
@@ -1684,26 +1703,27 @@
           <h4>Useful Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#about">About us</a></li>
+            <li><a href="index.html#about">About Me</a></li>
             <li><a href="index.html#services">Services</a></li>
-            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
           </ul>
         </div>
 
         <div class="col-lg-2 col-6 footer-links">
-          <h4>Our Services</h4>
+          <h4>Services</h4>
           <ul>
             <li><a href="Services/development.html">Development</a></li>
-            <li><a href="Services/ai-machine-learning.html">AI & ML</a></li>
+            <li><a href="Services/ai-machine-learning.html">AI &amp; ML</a></li>
             <li><a href="Services/ui-ux-design.html">UI/UX Design</a></li>
             <li><a href="Services/digital-marketing.html">Marketing</a></li>
             <li><a href="Services/seo-services.html">SEO</a></li>
-            <li><a href="Services/shopify-wordpress.html">Shopify & WP</a></li>
+            <li><a href="Services/shopify-wordpress.html">Shopify &amp; WP</a></li>
           </ul>
         </div>
 
         <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
-          <h4>Contact Us</h4>
+          <h4>Contact</h4>
           <p>Lahore, Pakistan</p>
           <p class="mt-4"><strong>Phone:</strong> <span><a href="tel:+923216704217">+92 321 6704217</a></span></p>
           <p><strong>Email:</strong>
@@ -1712,6 +1732,10 @@
         </div>
 
       </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2026</span> <strong class="px-1 sitename">Haseeb Naqash</strong>. All Rights Reserved.</p>
     </div>
 
 
@@ -1731,7 +1755,6 @@
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
@@ -1739,41 +1762,64 @@
   <!-- Web3Forms Ajax Script -->
   <script>
     const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
 
-    contactForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const formData = new FormData(contactForm);
-      const object = Object.fromEntries(formData);
-      const json = JSON.stringify(object);
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const formData = new FormData(contactForm);
+        const object = Object.fromEntries(formData);
+        const json = JSON.stringify(object);
 
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      const originalText = submitBtn.innerHTML;
-      submitBtn.innerHTML = "Sending...";
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const btnLabel = submitBtn.querySelector('.btn-label');
+        const originalText = btnLabel ? btnLabel.textContent : submitBtn.textContent;
 
-      fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: json
-      })
-        .then(async (response) => {
-          if (response.status == 200) {
-            alert("Thank You! Your message has been sent successfully.");
-            contactForm.reset();
-          } else {
-            alert("Something went wrong!");
-          }
+        submitBtn.disabled = true;
+        if (btnLabel) btnLabel.textContent = "Sending...";
+        if (formStatus) {
+          formStatus.hidden = true;
+          formStatus.className = 'form-status';
+        }
+
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: json
         })
-        .catch(error => {
-          console.error(error);
-          alert("Something went wrong!");
-        })
-        .then(function () {
-          submitBtn.innerHTML = originalText;
-        });
-    });
+          .then(async (response) => {
+            const data = await response.json().catch(() => ({}));
+            if (response.status === 200) {
+              if (formStatus) {
+                formStatus.textContent = "Thank you! Your message has been sent. I'll get back to you soon.";
+                formStatus.className = 'form-status is-success';
+                formStatus.hidden = false;
+              }
+              contactForm.reset();
+            } else {
+              if (formStatus) {
+                formStatus.textContent = data.message || "Something went wrong. Please try again or reach out via WhatsApp.";
+                formStatus.className = 'form-status is-error';
+                formStatus.hidden = false;
+              }
+            }
+          })
+          .catch(() => {
+            if (formStatus) {
+              formStatus.textContent = "Network error. Please check your connection or message me on WhatsApp.";
+              formStatus.className = 'form-status is-error';
+              formStatus.hidden = false;
+            }
+          })
+          .finally(() => {
+            submitBtn.disabled = false;
+            if (btnLabel) btnLabel.textContent = originalText;
+          });
+      });
+    }
   </script>
 
 </body>

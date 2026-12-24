@@ -884,6 +884,35 @@ section,
   background: linear-gradient(160deg, #ffffff 0%, #f2f2f4 55%, #fbe9e9 100%);
 }
 
+.hero-bg-animation .hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  opacity: 0.28;
+}
+
+.hero-bg-animation .hero-glow-1 {
+  width: 420px;
+  height: 420px;
+  top: -80px;
+  right: -60px;
+  background: radial-gradient(circle, var(--accent-color) 0%, transparent 70%);
+}
+
+.hero-bg-animation .hero-glow-2 {
+  width: 380px;
+  height: 380px;
+  bottom: 40px;
+  left: -80px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent-color), #3b82f6 50%) 0%, transparent 70%);
+  opacity: 0.18;
+}
+
+:root[data-theme="light"] .hero-bg-animation .hero-glow {
+  opacity: 0.18;
+}
+
 .hero-bg-animation .hero-canvas {
   position: absolute;
   inset: 0;
@@ -997,22 +1026,131 @@ section,
   z-index: 3;
 }
 
-.hero h2 {
-  margin: 0;
-  font-size: 48px;
-  font-weight: 700;
+.scrolled .header {
+  background-color: color-mix(in srgb, var(--background-color), transparent 12%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.14);
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
 }
 
+.hero .hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 18px;
+  margin-bottom: 24px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  color: var(--heading-color);
+  background: color-mix(in srgb, var(--surface-color), transparent 20%);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  backdrop-filter: blur(8px);
+}
+
+.hero .hero-badge .status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+  animation: hero-pulse 2s infinite;
+}
+
+@keyframes hero-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55);
+  }
+
+  70% {
+    box-shadow: 0 0 0 8px rgba(34, 197, 94, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+.hero h1,
+.hero h2 {
+  margin: 0;
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+}
+
+.hero .hero-name {
+  color: var(--accent-color);
+}
+
+.hero p.hero-typed,
 .hero p {
-  margin: 10px 0 0 0;
+  margin: 14px 0 0 0;
   font-size: 24px;
-  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
 }
 
 .hero p span {
   color: var(--accent-color);
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   border-bottom: 2px solid var(--accent-color);
+}
+
+.hero p.hero-summary {
+  max-width: 640px;
+  margin: 20px auto 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--default-color), transparent 28%);
+}
+
+.hero .hero-cta {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.hero .btn-hero-primary,
+.hero .btn-hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero .btn-hero-primary {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border: 1px solid var(--accent-color);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-color), transparent 65%);
+}
+
+.hero .btn-hero-primary:hover {
+  color: var(--contrast-color);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--accent-color), transparent 55%);
+}
+
+.hero .btn-hero-secondary {
+  background: color-mix(in srgb, var(--surface-color), transparent 25%);
+  color: var(--heading-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 78%);
+  backdrop-filter: blur(8px);
+}
+
+.hero .btn-hero-secondary:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
 }
 
 .hero .social-links {
@@ -1026,28 +1164,42 @@ section,
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 50px;
-  height: 50px;
+  width: 46px;
+  height: 46px;
   border-radius: 50%;
   background: color-mix(in srgb, var(--default-color), transparent 92%);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
   color: var(--default-color);
-  font-size: 20px;
+  font-size: 19px;
   transition: 0.3s;
 }
 
 .hero .social-links a:hover {
   background: var(--accent-color);
+  border-color: var(--accent-color);
   color: var(--contrast-color);
   transform: translateY(-3px);
 }
 
 @media (max-width: 768px) {
+  .hero h1,
   .hero h2 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
+  .hero p.hero-typed,
   .hero p {
     font-size: 20px;
+  }
+
+  .hero p.hero-summary {
+    font-size: 15px;
+  }
+
+  .hero .btn-hero-primary,
+  .hero .btn-hero-secondary {
+    padding: 11px 22px;
+    font-size: 14px;
   }
 }
 
@@ -2449,51 +2601,92 @@ section,
   color: var(--default-color);
 }
 
-.contact .php-email-form {
+.contact .php-email-form,
+.contact .custom-contact-form {
   background: var(--surface-color);
   padding: 40px;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-.contact .php-email-form .form-control {
-  color: var(--default-color);
-  background-color: var(--surface-color);
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
-  padding: 12px 15px;
+.contact .php-email-form .form-control,
+.contact .custom-contact-form .form-control {
+  color: var(--heading-color);
+  background-color: color-mix(in srgb, var(--background-color), transparent 30%);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 82%);
+  padding: 13px 16px;
   font-size: 14px;
-  border-radius: 5px;
-  transition: 0.3s;
+  border-radius: 8px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.contact .php-email-form .form-control:focus {
+.contact .php-email-form .form-control:focus,
+.contact .custom-contact-form .form-control:focus {
+  color: var(--heading-color);
+  background-color: var(--background-color);
   border-color: var(--accent-color);
-  box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--accent-color), transparent 80%);
+  box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--accent-color), transparent 82%);
+  outline: none;
 }
 
-.contact .php-email-form .form-control::placeholder {
-  color: color-mix(in srgb, var(--default-color), transparent 70%);
+.contact .php-email-form .form-control::placeholder,
+.contact .custom-contact-form .form-control::placeholder {
+  color: color-mix(in srgb, var(--default-color), transparent 48%);
 }
 
-.contact .php-email-form textarea.form-control {
-  min-height: 120px;
+.contact .php-email-form textarea.form-control,
+.contact .custom-contact-form textarea.form-control {
+  min-height: 140px;
+  resize: vertical;
 }
 
-.contact .php-email-form button[type=submit] {
+.contact .custom-contact-form .form-status {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.contact .custom-contact-form .form-status.is-success {
+  color: #16a34a;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.contact .custom-contact-form .form-status.is-error {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.contact .php-email-form button[type=submit],
+.contact .custom-contact-form button[type=submit] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: var(--accent-color);
   color: var(--contrast-color);
   border: none;
-  padding: 12px 40px;
-  font-size: 16px;
+  padding: 13px 38px;
+  font-size: 15px;
   font-weight: 600;
-  border-radius: 5px;
+  border-radius: 50px;
   cursor: pointer;
-  transition: 0.3s;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--accent-color), transparent 68%);
 }
 
-.contact .php-email-form button[type=submit]:hover {
-  background: color-mix(in srgb, var(--accent-color), transparent 20%);
+.contact .php-email-form button[type=submit]:hover:not(:disabled),
+.contact .custom-contact-form button[type=submit]:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent-color), transparent 12%);
   transform: translateY(-2px);
+}
+
+.contact .custom-contact-form button[type=submit]:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }
 
 @media (max-width: 768px) {
@@ -2515,8 +2708,9 @@ section,
     font-size: 16px;
   }
 
-  .contact .php-email-form {
-    padding: 30px 20px;
+  .contact .php-email-form,
+  .contact .custom-contact-form {
+    padding: 28px 20px;
   }
 }
 
